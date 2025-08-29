@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Ahmed Salama</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="tailwind.config.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="overflow-x-hidden">
+    <div class="fixed top-0 right-0 w-11/12 translate-y-[-80%] -z-10">
+        <img src="images/header-bg-color.png" alt="" class="w-full">
+    </div>
+    <nav class="w-full fixed items-center justify-between flex px-5 lg:px-8 xl:px-[8%] z-50 py-4">
+        <img src="images/logo.png" alt="Logo" class="w-28">
+        <ul class="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 shadow-sm bg-white opacity-85">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">My Work</a></li>
+            <li><a href="contact">Contact</a></li>
+        </ul>
+        <div class="flex items-center justify-between gap-4">
+            <button><img src="images/moon_icon.png" alt="Toggler" class="w-6"></button>
+            <a href="#contact" class="hidden lg:flex items-center px-10 py-2.5 border gap-3 rounded-full border-gray-500 ml-4">Contact <img src="images/arrow-icon.png" alt="Contact" class="w-3"></a>
+            <button class="block md:hidden ml-3 cursor-pointer" onclick="openMenu()">
+                <img src="images/menu-black.png" alt="" class="w-6">
+            </button>
+        </div>
+
+        <!-- --------- Mobile view -------------- -->
+         <ul id= "sideMenu" class="md:hidden fixed top-0 -right-64 bottom-0 w-64 h-full px-10 py-20 flex-col gap-4 flex  items-start bg-rose-50 transition-all duration-700 ">
+
+            <div class="absolute right-6 top-6 cursor-pointer" onclick="closeMenu()">
+                <img src="images/close-black.png" class="w-5 cursor-pointer" alt="">
+            </div>
+
+            <li><a href="#top" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About me</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#work" onclick="closeMenu()">My Work</a></li>
+            <li><a href="contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- -------------- HEADER --------------- -->
+    <div id="top" class="flex flex-col mx-auto items-center justify-center h-screen w-11/12 max-w-3xl text-center
+     gap-4">
+        <img src="images/profile-img.png" alt="Profile Photo" class="w-32 rounded-full">
+        <h3 class="flex gap-2 items-center text-xl md:text-2xl mb-3 ">Hi! I'm Elin Jada <img src="images/hand-icon.png" class="w-6" alt=""></h3>
+        <h1 class="text-3xl sm:6xl lg:text-[66px]">
+            frontend web developer based in London.
+        </h1>
+        <p class="max-w-2xl mx-auto">
+            I'm a frontend developer from California, USA with 10 years of experience in mutliple companies like Microsoft, Tesla Apple.
+        </p>
+         <div class="flex gap-4 flex-col sm:flex-row items-center mt-4">
+            <a href="#contact" class="px-10 py-3 border rounded-full bg-gradient-to-r from-[#b820e6] to-[#da7d20] text-white items-center gap-2 flex">Contact me <img src="images/right-arrow-bold-dark.png" class="w-4" alt=""></a>
+
+            <a href="./images/logo.png" download class="px-10 py-3 border rounded-full border-gray-500 bg-white items-center gap-2 flex">my resume <img src="images/download-icon.png" class="w-4" alt=""></a>
+            
+        </div>
+    </div>
+
+    <!-- ----------- About ME  --------------- -->
+     <div class="w-full px-[12%] py-10 scroll-mt-15" id="about">
+        <h4 class="text-center mb-2 text-lg">Indroduction</h4>
+        <h2 class="text-center text-5xl">About me</h2>
+        <div class="flex w-full flex-col lg:flex-row items-center gap-20 my-20 ">
+            <div class="max-w-max mx-auto relative">
+                <img src="images/user-image.png" alt="" class="w-64 sm:w-80 rounded-3xl max-w-none">
+                <div class="bg-white w-1/2 aspect-square absolute right-0 bottom-0 rounded-full translate-x-1/4 translate-y-1/3 shadow-[0_4px_55px_rgba(149,0,162,0.25)] flex items-center justify-center">
+                    <img src="images/circular-text.png" alt="" class="w-full">
+                    <img src="images/dev-icon.png" alt="" class="w-1/4 absolute">
+                </div>
+            </div>
+            <div class="flex-1">
+                <p class="mb-10">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perspiciatis dolores sunt possimus ratione aspernatur cum a? Fugit amet, quam placeat consectetur eligendi eius repellat aspernatur ex quidem magni molestiae porro officiis explicabo quae harum voluptates. Commodi iure error officiis itaque!
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <li class="border-[0.5px] border-gray-400 rounded-xl cursor-pointer hover:bg-[#fcf4ff] hover:-translate-y-1 duration-500 p-6 hover:shadow-[4px_4px_0_#000]">
+                        <img src="images/code-icon.png" alt="" class="w-7 mt-3">
+                        <h3 class="my-4 font-semibold text-gray-700">Languages</h3>
+                        <p class="text-gray-600 text-sm">HTML, CSS, JavaScript, React JS, Next JS</p>
+                    </li>
+                    <li class="border-[0.5px] border-gray-400 rounded-xl cursor-pointer hover:bg-[#fcf4ff] hover:-translate-y-1 duration-500 p-6 hover:shadow-[4px_4px_0_#000]">
+                        <img src="images/edu-icon.png" alt="" class="w-7 mt-3">
+                        <h3 class="my-4 font-semibold text-gray-700">Education</h3>
+                        <p class="text-gray-600 text-sm">B.Tech in Computer Science</p>
+                    </li>
+                    <li class="border-[0.5px] border-gray-400 rounded-xl cursor-pointer hover:bg-[#fcf4ff] hover:-translate-y-1 duration-500 p-6 hover:shadow-[4px_4px_0_#000]">
+                        <img src="images/project-icon.png" alt="" class="w-7 mt-3">
+                        <h3 class="my-4 font-semibold text-gray-700">Projects</h3>
+                        <p class="text-gray-600 text-sm">Build more than 5 projects</p>
+                    </li>
+                </ul>
+                <h4 class="my-6 text-gray-700">Tools I use</h4>
+                <ul class="flex items-center gap-3 sm:gap-5">
+                    <li class="flex items-center justify-center w-12 sm:14 aspect-square border border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500">
+                        <img src="images/vscode.png" alt="" class="w-5 sm:-w-7">
+                    </li>
+                    <li class="flex items-center justify-center w-12 sm:14 aspect-square border border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500">
+                        <img src="images/firebase.png" alt="" class="w-5 sm:-w-7">
+                    </li>
+                    <li class="flex items-center justify-center w-12 sm:14 aspect-square border border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500">
+                        <img src="images/mongodb.png" alt="" class="w-5 sm:-w-7">
+                    </li>
+                    <li class="flex items-center justify-center w-12 sm:14 aspect-square border border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500">
+                        <img src="images/figma.png" alt="" class="w-5 sm:-w-7">
+                    </li>
+                    <li class="flex items-center justify-center w-12 sm:14 aspect-square border border-gray-400 rounded-lg cursor-pointer hover:-translate-y-1 duration-500">
+                        <img src="images/git.png" alt="" class="w-5 sm:-w-7">
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+     </div>
+     
+   
+    <!-- ----------- Services  --------------- -->
+   
+    <div id="services" class="w-full px-[12%] py-10 scroll-mt-20">
+         <h4 class="text-center mb-2 text-lg">What I offer</h4>
+        <h2 class="text-center text-5xl">My Services</h2>
+        <p class="text-center max-w-2xl mx-auto mt-5 mb-12">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut neque quo ea aliquid ducimus quam quidem dolores culpa tenetur molestiae ipsam quod sequi fugiat repudiandae, officia natus omnis quis harum?</p>
+        
+        <div class="grid grid-cols-4 gap-6 mr-10">
+            <div>
+                <img src="images/web-icon.png" class="w-10">
+                <h3 class="text-lg my-4 text-gray-700">Web Design</h3>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- ----------- JS  --------------- -->
+     <script src="script.js"></script>
+</body>
+</html>
